@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gizmo - Tech & Gaming Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="logo">🎮 Gizmo</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Technology</a></li>
+      <li><a href="#">Gaming</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <!-- THEME SWITCHER -->
+    <div class="theme-switcher">
+      <span>Theme:</span>
+      <button onclick="setTheme('dark-theme')" class="theme-btn dark-btn" title="Dark">🌙</button>
+      <button onclick="setTheme('light-theme')" class="theme-btn light-btn" title="Light">☀️</button>
+      <button onclick="setTheme('gaming-theme')" class="theme-btn gaming-btn" title="Gaming">🎮</button>
+      <button onclick="setTheme('tech-theme')" class="theme-btn tech-btn" title="Tech">💻</button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Welcome to <span class="highlight">Gizmo</span></h1>
+    <p>Your go-to blog for the latest in Technology & Gaming</p>
+    <button class="explore-btn">Explore Posts</button>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+    <div class="category-card">
+      <span>💻</span>
+      <h3>Technology</h3>
+      <p>Latest tech news & reviews</p>
+    </div>
+    <div class="category-card">
+      <span>🎮</span>
+      <h3>Gaming</h3>
+      <p>Game reviews & updates</p>
+    </div>
+  </section>
+
+  <!-- BLOG POSTS -->
+  <section class="posts-section">
+    <h2>Latest Posts</h2>
+    <div class="posts-grid">
+
+      <div class="post-card">
+        <div class="post-tag tech-tag">Technology</div>
+        <h3>Top 10 Gadgets of 2026</h3>
+        <p>Discover the most amazing tech gadgets that are changing the world this year...</p>
+        <div class="post-footer">
+          <span>📅 April 2026</span>
+          <a href="#" class="read-more">Read More →</a>
+        </div>
+      </div>
+
+      <div class="post-card">
+        <div class="post-tag gaming-tag">Gaming</div>
+        <h3>Best Games to Play in 2026</h3>
+        <p>From action to RPG, here are the top games every gamer must play right now...</p>
+        <div class="post-footer">
+          <span>📅 April 2026</span>
+          <a href="#" class="read-more">Read More →</a>
+        </div>
+      </div>
+
+      <div class="post-card">
+        <div class="post-tag tech-tag">Technology</div>
+        <h3>AI is Changing Everything</h3>
+        <p>Artificial Intelligence is transforming how we live, work and play games...</p>
+        <div class="post-footer">
+          <span>📅 March 2026</span>
+          <a href="#" class="read-more">Read More →</a>
+        </div>
+      </div>
+
+      <div class="post-card">
+        <div class="post-tag gaming-tag">Gaming</div>
+        <h3>PlayStation vs Xbox in 2026</h3>
+        <p>The ultimate console war continues. Which one should you buy this year?...</p>
+        <div class="post-footer">
+          <span>📅 March 2026</span>
+          <a href="#" class="read-more">Read More →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>🎮 Gizmo Blog — Technology & Gaming</p>
+    <p>© 2026 Gizmo. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

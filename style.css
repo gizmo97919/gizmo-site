@@ -1,0 +1,304 @@
+/* ===== BASE STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* ===== DARK THEME (Default) ===== */
+body.dark-theme {
+  background: #0f0f0f;
+  color: #ffffff;
+  --accent: #a855f7;
+  --nav-bg: #1a1a1a;
+  --card-bg: #1e1e1e;
+  --border: #333;
+}
+
+/* ===== LIGHT THEME ===== */
+body.light-theme {
+  background: #f5f5f5;
+  color: #111111;
+  --accent: #3b82f6;
+  --nav-bg: #ffffff;
+  --card-bg: #ffffff;
+  --border: #ddd;
+}
+
+/* ===== GAMING THEME ===== */
+body.gaming-theme {
+  background: #0a0a0a;
+  color: #ffffff;
+  --accent: #00ff88;
+  --nav-bg: #111111;
+  --card-bg: #111111;
+  --border: #00ff8844;
+}
+
+/* ===== TECH THEME ===== */
+body.tech-theme {
+  background: #020c1b;
+  color: #ccd6f6;
+  --accent: #00d4ff;
+  --nav-bg: #0a192f;
+  --card-bg: #0a192f;
+  --border: #00d4ff44;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: var(--nav-bg);
+  border-bottom: 2px solid var(--accent);
+  flex-wrap: wrap;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+/* ===== THEME SWITCHER ===== */
+.theme-switcher {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.theme-switcher span {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.theme-btn {
+  border: 2px solid var(--border);
+  background: transparent;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.theme-btn:hover {
+  border-color: var(--accent);
+  transform: scale(1.2);
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.highlight {
+  color: var(--accent);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.explore-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.explore-btn:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+/* ===== CATEGORIES ===== */
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 15px;
+  padding: 30px 50px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-5px);
+}
+
+.category-card span {
+  font-size: 2.5rem;
+}
+
+.category-card h3 {
+  margin-top: 10px;
+  color: var(--accent);
+}
+
+/* ===== POSTS SECTION ===== */
+.posts-section {
+  padding: 50px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.posts-section h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--accent);
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.post-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.post-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-5px);
+}
+
+.post-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.tech-tag {
+  background: #3b82f622;
+  color: #3b82f6;
+  border: 1px solid #3b82f6;
+}
+
+.gaming-tag {
+  background: #22c55e22;
+  color: #22c55e;
+  border: 1px solid #22c55e;
+}
+
+.post-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.post-card p {
+  opacity: 0.75;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.read-more {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 30px;
+  background: var(--nav-bg);
+  border-top: 2px solid var(--accent);
+  opacity: 0.8;
+  margin-top: 60px;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .posts-section {
+    padding: 30px 20px;
+  }
+}
